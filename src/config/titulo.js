@@ -1,1 +1,3 @@
-module.exports = 'Ecored Base PKG'
+module.exports =
+ 
+  'Fundamentos, implementación y evaluación de sistemas energéticos renovables'
