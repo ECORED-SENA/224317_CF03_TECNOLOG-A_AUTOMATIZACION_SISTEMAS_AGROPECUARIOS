@@ -6,7 +6,16 @@
         .titulo-principal__numero
           span 8
         h1 Diagnóstico de sistemas energéticos renovables
-
+      .row.mb-5.justify-content-center.align-items-lg-stretch
+        .col-12.col-sm-9.col-lg-4.d-flex.mb-4.mb-lg-0.order-1.order-lg-2(data-aos="fade-right")
+          figure.mb-0.w-100.h-100
+            img.w-100.h-100.rounded-3(
+              src='@/assets/curso/temas/t1/img1.png',
+              alt='',
+              style="object-fit: cover;"
+            )
+        .col-12.col-lg-8.d-flex.order-2.order-lg-1(data-aos="fade-left")
+          p.mb-0.bg-color-2.p-4.w-100.d-flex.align-items-center Un
       Separador
       //- Inicio Tema8.1
       .row
